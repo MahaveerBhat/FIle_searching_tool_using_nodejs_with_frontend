@@ -1,0 +1,14 @@
+{
+  "name": "file-search-tool",
+  "version": "1.0.0",
+  "description": "A simple Node.js file search tool",
+  "main": "search.js",
+  "scripts": {
+    "start": "node search.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

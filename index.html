@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Search Tool</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2em; }
+    input, button { padding: 0.5em; margin: 0.5em 0; }
+    #results { margin-top: 1em; }
+    .file { margin: 0.2em 0; }
+  </style>
+</head>
+<body>
+  <h1>File Search Tool</h1>
+  <form id="searchForm">
+    <label>Directory: <input type="text" id="directory" value="." required></label><br>
+    <label>Pattern: <input type="text" id="pattern" value=".*" required></label><br>
+    <button type="submit">Search</button>
+  </form>
+  <div id="results"></div>
+  <script src="search-frontend.js"></script>
+</body>
+</html>
